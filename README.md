@@ -21,6 +21,7 @@ A modern, interactive 3D developer portfolio built with **React**, **TypeScript*
 - **Deployment:** Vercel (CI/CD via GitHub)
 
 ### Skills Featured
+
 - **Programming:** Python, Java, SQL, C, JavaScript
 - **AI, Data & Cloud:** Artificial Intelligence, Machine Learning, Deep Learning, Data Analytics, Computer Vision, Generative AI, Oracle Cloud Infrastructure (OCI), Google Cloud Vertex AI
 - **Libraries & Frameworks:** PyTorch, OpenCV, React.js, Node.js, Express.js, HTML/CSS
@@ -36,7 +37,7 @@ To run this project locally:
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/HaarishV/Portfolio-Website.git](https://github.com/HaarishV/Portfolio-Website.git)
+git clone https://github.com/HaarishV/Portfolio-Website.git
 
 # 2. Navigate into the project directory
 cd Portfolio-Website
@@ -46,3 +47,27 @@ npm install
 
 # 4. Start the development server
 npm run dev
+```
+
+Open `http://localhost:5173` in your browser to view the site.
+
+### Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+---
+
+## Contact
+
+- **Name:** Haarish Vijayakumar
+- **Email:** haarishvijayakumar@gmail.com
+- **GitHub:** [github.com/HaarishV](https://github.com/HaarishV)
+
+---
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
