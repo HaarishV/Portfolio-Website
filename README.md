@@ -2,11 +2,15 @@
 
 A modern, interactive 3D developer portfolio built with **React**, **TypeScript**, **Vite**, **Three.js / React Three Fiber**, and **GSAP**. Designed with a minimal dark aesthetic, smooth scroll animations, and full responsiveness across desktop, tablet, and mobile devices.
 
+**Live Demo:** [haarishvijayakumar-portfolio.vercel.app](https://haarishvijayakumar-portfolio.vercel.app)
+
+---
+
 ---
 
 ## Features
 
-- **Interactive 3D Hero Section** — Custom 3D scene powered by Three.js and React Three Fiber.
+- **Interactive 3D Hero Section** - Custom 3D scene powered by Three.js and React Three Fiber.
 - **Smooth Animations** — Scroll-triggered animations and typography reveals using GSAP and SplitText.
 - **Categorized Tech Stack** — Interactive 3D physics spheres paired with a responsive skill badge grid.
 - **Responsive Design** — Optimized layouts for mobile (`< 768px`), tablet (`768px–1024px`), and desktop (`> 1024px`).
