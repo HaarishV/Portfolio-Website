@@ -218,3 +218,72 @@
     height: auto;
   }
 }
+@media only screen and (max-width: 767px) {
+  .work-section {
+    height: auto;
+    min-height: auto;
+    padding-bottom: 60px;
+    overflow-x: hidden;
+    overflow-y: visible;
+  }
+  .work-section h2 {
+    margin-top: 40px;
+    margin-bottom: 28px;
+    font-size: 44px;
+  }
+  .work-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 16px;
+    box-sizing: border-box;
+  }
+  .work-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    padding-right: 0;
+    transform: none !important;
+  }
+  .work-flex::before,
+  .work-flex::after {
+    display: none;
+  }
+  .work-box,
+  .work-flex .work-box:nth-child(even) {
+    width: 100%;
+    max-width: 100%;
+    padding: 24px 18px;
+    box-sizing: border-box;
+    flex-direction: column;
+    gap: 20px;
+    border-right: none;
+    border: 1px solid #363636;
+    border-radius: 12px;
+  }
+  .work-title {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .work-title h3 {
+    font-size: 32px;
+    line-height: 1.1;
+  }
+  .work-title > div {
+    text-align: right;
+    max-width: 100%;
+  }
+  .work-info > p {
+    width: 100%;
+  }
+  .work-image img {
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+}

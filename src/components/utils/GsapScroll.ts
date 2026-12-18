@@ -119,6 +119,9 @@ export function setCharTimeline(
         .to(character.rotation, { x: -0.04, duration: 2, delay: 1 }, 0);
     }
   } else {
+    gsap.set([".about-section", ".about-me", ".landing-container"], {
+      clearProps: "opacity,visibility,transform",
+    });
     if (character) {
       const tM2 = gsap.timeline({
         scrollTrigger: {

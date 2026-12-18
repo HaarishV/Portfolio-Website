@@ -187,3 +187,49 @@ body {
     font-size: 40px;
   }
 }
+@media screen and (max-width: 767px) {
+  html,
+  body {
+    height: auto !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+  #smooth-wrapper,
+  #smooth-content {
+    position: static !important;
+    height: auto !important;
+    transform: none !important;
+    overflow: visible !important;
+  }
+  .techstack {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    width: 100%;
+    max-width: 100%;
+    min-height: auto;
+    padding: 3.5rem 16px;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+  .techstack h2 {
+    font-size: 36px;
+    word-break: break-word;
+  }
+  .tech-canvas {
+    height: 280px;
+  }
+  .techstack-skills {
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: 1fr;
+  }
+  .techstack-category {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .techstack-badges {
+    justify-content: center;
+  }
+}

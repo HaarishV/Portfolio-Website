@@ -56,24 +56,33 @@ const Work = () => {
     const box = document.getElementsByClassName("work-box");
     if (!box.length) return;
 
-    const timeline = gsap.timeline({
-      scrollTrigger: {
-        trigger: ".work-section",
-        start: "top top",
-        end: () => `+=${getTranslateX()}`,
-        scrub: true,
-        pin: true,
-        pinSpacing: true,
-        anticipatePin: 1,
-        invalidateOnRefresh: true,
-        id: "work",
-      },
-    });
+    const mm = gsap.matchMedia();
 
-    timeline.to(".work-flex", {
-      x: () => -getTranslateX(),
-      ease: "none",
-      invalidateOnRefresh: true,
+    mm.add("(min-width: 768px)", () => {
+      const timeline = gsap.timeline({
+        scrollTrigger: {
+          trigger: ".work-section",
+          start: "top top",
+          end: () => `+=${getTranslateX()}`,
+          scrub: true,
+          pin: true,
+          pinSpacing: true,
+          anticipatePin: 1,
+          invalidateOnRefresh: true,
+          id: "work",
+        },
+      });
+
+      timeline.to(".work-flex", {
+        x: () => -getTranslateX(),
+        ease: "none",
+        invalidateOnRefresh: true,
+      });
+
+      return () => {
+        timeline.kill();
+        ScrollTrigger.getById("work")?.kill();
+      };
     });
 
     const refreshTriggers = () => {
@@ -100,8 +109,7 @@ const Work = () => {
         img.removeEventListener("load", refreshTriggers);
         img.removeEventListener("error", refreshTriggers);
       });
-      timeline.kill();
-      ScrollTrigger.getById("work")?.kill();
+      mm.revert();
     };
   }, []);
   return (
