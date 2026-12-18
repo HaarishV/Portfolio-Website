@@ -1,65 +1,48 @@
-# My Portfolio Website - Overview 🚀
+# Haarish Vijayakumar — Portfolio Website
 
-This repository contains the open-source version of my personal portfolio website.  
-Feel free to explore the code and use it for learning and inspiration.
-
----
-
-## ⚠️ Usage Notice
-
-This project is shared for learning purposes only.
-
-Please do NOT:
-- Clone or replicate the full website or design
-- Repost it with minor content changes
-- Use this project for commercial/client work
-- Create tutorials or content using this exact project
-
-If you use parts of the code, you must provide proper credit linking back to the original repository.
-
-Build your own version — don’t just copy.
-
-— Moncy Yohannan
+A modern, interactive 3D developer portfolio built with **React**, **TypeScript**, **Vite**, **Three.js / React Three Fiber**, and **GSAP**. Designed with a minimal dark aesthetic, smooth scroll animations, and full responsiveness across desktop, tablet, and mobile devices.
 
 ---
 
-## 🛠️ Instructions
+## Features
 
-I have modified the GSAP Club plugins using trial versions.  
-⚠️ Note: Trial plugins cannot be used for production or hosting.
-
-For official GSAP Club plugins, refer here:  
-https://gsap.com/docs/v3/Installation/
-
----
-
-## ⚙️ Tech Stack
-
-React • TypeScript • GSAP • Three.js • WebGL • HTML • CSS • JavaScript
+- **Interactive 3D Hero Section** — Custom 3D scene powered by Three.js and React Three Fiber.
+- **Smooth Animations** — Scroll-triggered animations and typography reveals using GSAP and SplitText.
+- **Categorized Tech Stack** — Interactive 3D physics spheres paired with a responsive skill badge grid.
+- **Responsive Design** — Optimized layouts for mobile (`< 768px`), tablet (`768px–1024px`), and desktop (`> 1024px`).
+- **Project Showcase** — Highlighting work in AI, Computer Vision, Full Stack Web Development, and Certifications.
 
 ---
 
-## 🎨 Assets Usage
+## Tech Stack
 
-Some 3D assets included in this repository are free to use for learning purposes.
+- **Frontend:** React, TypeScript, Vite, HTML5, CSS3
+- **3D & Animation:** Three.js, React Three Fiber, GSAP (ScrollTrigger, SplitText)
+- **Deployment:** Vercel (CI/CD via GitHub)
 
-However:
-
-- The original 3D avatar used on my live portfolio is NOT included in this repository
-- That avatar is a custom asset created over ~1 month
-- It is not open source and not available for reuse
-
-Any usage, extraction, or redistribution of that avatar from my live website is strictly prohibited.
-
----
-
-![Protfolio-Preview](https://github.com/user-attachments/assets/3c4557e7-6392-4928-b8a9-7b2476ef4edd)
+### Skills Featured
+- **Programming:** Python, Java, SQL, C, JavaScript
+- **AI, Data & Cloud:** Artificial Intelligence, Machine Learning, Deep Learning, Data Analytics, Computer Vision, Generative AI, Oracle Cloud Infrastructure (OCI), Google Cloud Vertex AI
+- **Libraries & Frameworks:** PyTorch, OpenCV, React.js, Node.js, Express.js, HTML/CSS
+- **Databases:** MongoDB, MySQL, Firebase Firestore
+- **Core CS:** Data Structures & Algorithms, UML Modeling, CUDA
+- **Tools & Workflow:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab, Conda, UiPath
 
 ---
 
-## 📄 License
+## Getting Started
 
-This project is licensed under the Personal Portfolio License (PPL) v1.0.
+To run this project locally:
 
-See the LICENSE file for full details
+```bash
+# 1. Clone the repository
+git clone [https://github.com/HaarishV/Portfolio-Website.git](https://github.com/HaarishV/Portfolio-Website.git)
 
+# 2. Navigate into the project directory
+cd Portfolio-Website
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
+npm run dev
