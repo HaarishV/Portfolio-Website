@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#130d1d"/>
+      <stop offset="100%" stop-color="#0b080c"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7f40ff"/>
+      <stop offset="100%" stop-color="#c2a4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#bg2)" stroke="#2c2438" stroke-width="2"/>
+  <circle cx="160" cy="110" r="130" fill="#7f40ff" opacity="0.14"/>
+  <circle cx="650" cy="370" r="150" fill="#c2a4ff" opacity="0.09"/>
+
+  <rect x="44" y="42" width="712" height="396" rx="16" fill="#120d1a" stroke="#362c47" stroke-width="1.5"/>
+  <text x="76" y="88" fill="#c2a4ff" font-family="sans-serif" font-size="13" font-weight="600" letter-spacing="2">FITCOACH AI • PERSONALIZED ENGINE</text>
+  <text x="76" y="122" fill="#ffffff" font-family="sans-serif" font-size="26" font-weight="700">Adaptive Workout Planner</text>
+
+  <rect x="76" y="152" width="290" height="248" rx="14" fill="#191324" stroke="#322745"/>
+  <text x="98" y="186" fill="#eae5ec" font-family="sans-serif" font-size="15" font-weight="600">User Goal Profile</text>
+  <rect x="98" y="206" width="246" height="42" rx="8" fill="#231b33"/>
+  <text x="114" y="232" fill="#c2a4ff" font-family="sans-serif" font-size="13">Goal: Strength &amp; Conditioning</text>
+  <rect x="98" y="262" width="246" height="42" rx="8" fill="#231b33"/>
+  <text x="114" y="288" fill="#eae5ec" font-family="sans-serif" font-size="13">Auth &amp; API Sync: Active</text>
+  <rect x="98" y="324" width="246" height="48" rx="24" fill="url(#pulse)"/>
+  <text x="221" y="353" text-anchor="middle" fill="#0b080c" font-family="sans-serif" font-size="14" font-weight="700">Generate AI Plan</text>
+
+  <rect x="394" y="152" width="330" height="248" rx="14" fill="#191324" stroke="#322745"/>
+  <text x="418" y="186" fill="#eae5ec" font-family="sans-serif" font-size="15" font-weight="600">AI Workout Recommendations</text>
+  <polyline points="420,285 465,255 505,270 555,215 605,235 660,198 700,210" stroke="#c2a4ff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="555" cy="215" r="6" fill="#ffffff"/>
+  <circle cx="660" cy="198" r="6" fill="#c2a4ff"/>
+
+  <rect x="418" y="314" width="136" height="62" rx="10" fill="#231b33"/>
+  <text x="434" y="340" fill="#c2a4ff" font-family="sans-serif" font-size="12" font-weight="600">FRONTEND</text>
+  <text x="434" y="360" fill="#eae5ec" font-family="sans-serif" font-size="13">Interactive UI</text>
+
+  <rect x="568" y="314" width="136" height="62" rx="10" fill="#231b33"/>
+  <text x="584" y="340" fill="#c2a4ff" font-family="sans-serif" font-size="12" font-weight="600">BACKEND API</text>
+  <text x="584" y="360" fill="#eae5ec" font-family="sans-serif" font-size="13">Deployed Live</text>
+</svg>

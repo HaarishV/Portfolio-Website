@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#110c1a"/>
+      <stop offset="100%" stop-color="#0b080c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#bg3)" stroke="#2c2438" stroke-width="2"/>
+  <circle cx="280" cy="240" r="180" fill="#7f40ff" opacity="0.12"/>
+
+  <rect x="44" y="42" width="446" height="396" rx="16" fill="#130e1c" stroke="#362c47" stroke-width="1.5"/>
+  <rect x="64" y="64" width="132" height="28" rx="14" fill="#241b35"/>
+  <circle cx="82" cy="78" r="5" fill="#7bff9e"/>
+  <text x="96" y="82" fill="#eae5ec" font-family="sans-serif" font-size="12" font-weight="600">LIVE CAM • YOLOv8</text>
+
+  <circle cx="267" cy="212" r="46" stroke="#c2a4ff" stroke-width="2.5" fill="#221933"/>
+  <path d="M205 344 C205 292, 329 292, 329 344" stroke="#c2a4ff" stroke-width="2.5" fill="#221933"/>
+  <path d="M180 140 L180 118 L202 118" stroke="#c2a4ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M354 140 L354 118 L332 118" stroke="#c2a4ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M180 344 L180 366 L202 366" stroke="#c2a4ff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M354 344 L354 366 L332 366" stroke="#c2a4ff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="180" y="90" width="174" height="24" rx="6" fill="#7f40ff"/>
+  <text x="267" y="106" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700">FACE_DETECTED • 0.99</text>
+
+  <rect x="514" y="42" width="242" height="396" rx="16" fill="#171122" stroke="#362c47" stroke-width="1.5"/>
+  <text x="536" y="84" fill="#c2a4ff" font-family="sans-serif" font-size="12" font-weight="600" letter-spacing="1.5">FIREBASE FIRESTORE</text>
+  <text x="536" y="112" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="700">PresenceTrack</text>
+
+  <rect x="536" y="140" width="198" height="64" rx="10" fill="#221933" stroke="#3a2d52"/>
+  <text x="552" y="166" fill="#eae5ec" font-family="sans-serif" font-size="13" font-weight="600">User #104 Verified</text>
+  <text x="552" y="188" fill="#7bff9e" font-family="sans-serif" font-size="12">Synced • Real-time</text>
+
+  <rect x="536" y="220" width="198" height="64" rx="10" fill="#221933" stroke="#3a2d52"/>
+  <text x="552" y="246" fill="#eae5ec" font-family="sans-serif" font-size="13" font-weight="600">User #108 Verified</text>
+  <text x="552" y="268" fill="#7bff9e" font-family="sans-serif" font-size="12">Synced • Real-time</text>
+
+  <rect x="536" y="300" width="198" height="64" rx="10" fill="#221933" stroke="#3a2d52"/>
+  <text x="552" y="326" fill="#eae5ec" font-family="sans-serif" font-size="13" font-weight="600">OpenCV + PyTorch</text>
+  <text x="552" y="348" fill="#c2a4ff" font-family="sans-serif" font-size="12">Multi-user Pipeline</text>
+</svg>
