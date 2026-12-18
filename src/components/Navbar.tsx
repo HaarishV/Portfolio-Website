@@ -44,7 +44,9 @@ const Navbar = () => {
 
     syncSmoother();
 
-    const ctx = gsap.context(() => {
+    const mm = gsap.matchMedia();
+
+    mm.add("(min-width: 768px)", () => {
       const floatingEl =
         document.querySelector<HTMLElement>(".hero-floating-name");
       const anchorEl = document.querySelector<HTMLElement>(
@@ -118,6 +120,10 @@ const Navbar = () => {
           0
         );
       }
+
+      return () => {
+        tl.kill();
+      };
     });
 
     const onFontsReady = () => {
@@ -141,7 +147,7 @@ const Navbar = () => {
     window.addEventListener("resize", syncSmoother);
 
     return () => {
-      ctx.revert();
+      mm.revert();
       window.removeEventListener("resize", syncSmoother);
       links.forEach((elem) => {
         elem.removeEventListener("click", onLinkClick);

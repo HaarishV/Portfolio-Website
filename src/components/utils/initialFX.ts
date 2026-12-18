@@ -13,7 +13,11 @@ export function initialFX() {
   });
 
   var landingText = new SplitText(
-    [".landing-info h3", ".landing-intro h2", ".hero-floating-name"],
+    [
+      ".landing-info h3",
+      ".landing-intro h2",
+      window.innerWidth >= 768 ? ".hero-floating-name" : ".landing-name-anchor",
+    ],
     {
       type: "chars,lines",
       linesClass: "split-line",

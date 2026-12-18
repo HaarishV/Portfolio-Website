@@ -138,9 +138,10 @@
 }
 
 .landing-name-anchor {
-  visibility: hidden;
-  pointer-events: none;
-  user-select: none;
+  position: relative;
+  transform: none;
+  visibility: visible;
+  pointer-events: auto;
 }
 
 /* .landing-intro h1 span {
@@ -280,6 +281,11 @@ h2.landing-info-h2 {
   }
 }
 @media screen and (min-width: 768px) {
+  .landing-name-anchor {
+    visibility: hidden;
+    pointer-events: none;
+    user-select: none;
+  }
   .character-model {
     height: 80vh;
   }
